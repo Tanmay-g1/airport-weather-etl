@@ -16,6 +16,7 @@ SELECT
         2
     ) AS rolling_24h_avg_wind_kmh
 FROM fact_weather_hourly
+WHERE observation_time <= NOW()
 ORDER BY iata_code, observation_time DESC
 LIMIT 20;
 
@@ -55,6 +56,7 @@ SELECT
         2
     ) AS temp_change_1h_c
 FROM fact_weather_hourly
+WHERE observation_time <= NOW()
 ORDER BY iata_code, observation_time DESC
 LIMIT 20;
 
@@ -71,6 +73,7 @@ SELECT
         2
     ) AS running_total_precip_mm
 FROM fact_weather_hourly
+WHERE observation_time <= NOW()
 ORDER BY iata_code, observation_time DESC
 LIMIT 20;
 
@@ -89,6 +92,7 @@ WITH ranked_obs AS (
             ORDER BY observation_time DESC
         ) AS rn
     FROM fact_weather_hourly
+    WHERE observation_time <= NOW()
 )
 SELECT
     iata_code,

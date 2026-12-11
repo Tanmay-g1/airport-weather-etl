@@ -160,7 +160,13 @@ Non-passing checks are persisted to `dq_issues`, and critical failures abort the
 2026-12-11 22:08:59 | INFO     | airport_weather_etl.load | Upserted 480 rows into fact_weather_hourly.
 ```
 
-Sample Analytics Output (Query 8 — Pipeline Health Summary):
+Sample Analytics Output (Query 1 — Rolling 24h Avg Wind Speed, & Query 8 — Pipeline Health Summary):
+```text
+iata_code          observation_time  wind_speed_kmh  rolling_24h_avg_wind_kmh
+      BLR 2026-12-11 17:00:00+00:00             9.0                     10.70
+      BLR 2026-12-11 16:00:00+00:00             9.0                     10.64
+      BLR 2026-12-11 15:00:00+00:00            10.3                     10.60
+```
 ```text
  total_runs  successful_runs  success_rate_pct  avg_rows_loaded                 last_finished_at
           2                2             100.0            480.0 2026-12-11 16:38:59.058872+00:00
