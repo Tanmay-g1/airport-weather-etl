@@ -1,0 +1,7 @@
+requests>=2.31.0
+pandas>=2.1.0
+numpy>=1.26.0
+SQLAlchemy>=2.0.25
+psycopg2-binary>=2.9.9
+pytest>=8.0.0
+python-dotenv>=1.0.1

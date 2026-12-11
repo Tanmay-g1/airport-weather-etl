@@ -1,0 +1,11 @@
+iata_code,name,city,country,latitude,longitude
+DEL,Indira Gandhi International Airport,New Delhi,India,28.5562,77.1000
+BOM,Chhatrapati Shivaji Maharaj International Airport,Mumbai,India,19.0896,72.8656
+BLR,Kempegowda International Airport,Bengaluru,India,13.1986,77.7066
+ORD,O'Hare International Airport,Chicago,United States,41.9742,-87.9073
+EWR,Newark Liberty International Airport,Newark,United States,40.6895,-74.1745
+SFO,San Francisco International Airport,San Francisco,United States,37.6213,-122.3790
+IAH,George Bush Intercontinental Airport,Houston,United States,29.9902,-95.3368
+LHR,London Heathrow Airport,London,United Kingdom,51.4700,-0.4543
+DXB,Dubai International Airport,Dubai,United Arab Emirates,25.2532,55.3657
+SIN,Singapore Changi Airport,Singapore,Singapore,1.3644,103.9915
